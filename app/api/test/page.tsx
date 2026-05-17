@@ -1,6 +1,6 @@
 
 export default function test() {
     return(<>
-    test
+    after test
     </>)
 }
